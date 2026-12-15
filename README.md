@@ -1,8 +1,17 @@
-# mathewcosta.com
+[![Matheus Costa — Indie developer](README-banner.png)](https://mathewcosta.com/)
 
-Serve the static site with `python3 -m http.server 4173 --bind 127.0.0.1 --directory public`.
-Deploy only `public/`. No build step is required.
+I’m an indie developer based in Brazil and a Senior Frontend Engineer at BitLyft Security. I’ve spent 15 years building software, from payment systems to cybersecurity tools. These days I mostly work with React and TypeScript.
 
-To change the portrait, replace `public/assets/portrait.png` with a transparent,
-front-facing cutout with a similar crop (481 × 632). The site applies grayscale
-and the fade in CSS. The Japanese font contains only a subset of characters.
+On my own time, I build tools I want to use and share them with others.
+
+## [Weedout](https://github.com/c3d-gg/weedout)
+
+I built Weedout so I could remove the background from a photo without uploading it anywhere. It’s a free, open-source desktop app for Windows and Ubuntu. Once you download a model, you can work offline.
+
+[![Weedout showing a red panda before and after background removal](public/assets/weedout.webp)](https://github.com/c3d-gg/weedout)
+
+[Download Weedout](https://github.com/c3d-gg/weedout/releases/latest) · [View source](https://github.com/c3d-gg/weedout)
+
+---
+
+[mathewcosta.com](https://mathewcosta.com/) · [Português do Brasil](https://mathewcosta.com/pt-br/) · [LinkedIn](https://www.linkedin.com/in/mathewcst/) · [GitHub](https://github.com/mathewcst)
