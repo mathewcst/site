@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" preserveAspectRatio="none">
+  <defs>
+    <pattern id="lights" width="23" height="34" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#fe4355" opacity=".52" d="M0 2h3m2 0h2m9 6h4M3 18h8m6 6h2m-15 5h2"/>
+    </pattern>
+    <g id="tower">
+      <path fill="#0d0c13" d="M0 0h44v230H0zM6-8h22V0H6z"/>
+      <path fill="url(#lights)" d="M0 3h36v220H0z"/>
+      <path fill="none" stroke="#6f2834" d="M1 92V0h43M16-8v-42M26-8v-23M39 2v56"/>
+      <circle fill="#ff5056" cx="16" cy="-50" r="2"/>
+    </g>
+    <g id="street">
+      <use href="#tower" x="0" y="143"/><use href="#tower" x="42" y="79"/>
+      <use href="#tower" x="78" y="124"/><use href="#tower" x="128" y="172"/>
+      <use href="#tower" x="170" y="57"/><use href="#tower" x="207" y="114"/>
+      <use href="#tower" x="238" y="131"/><use href="#tower" x="283" y="82"/>
+    </g>
+  </defs>
+  <use href="#street"/><use href="#street" transform="translate(900 0) scale(-1 1)"/>
+  <use href="#street" transform="translate(55 132) scale(1.4 .8)"/>
+  <use href="#street" transform="translate(844 103) scale(-1.25 1)"/>
+</svg>
